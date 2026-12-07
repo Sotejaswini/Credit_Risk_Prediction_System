@@ -128,7 +128,7 @@ Credit-Risk-Prediction-System/
 
 ## 🗂 Dataset
 
-File: `data/raw/credit_risk_dataset.csv` (the public *Credit Risk Dataset*, one row per loan application).
+File: `data/raw/credit_risk_dataset.csv` (the public *Credit Risk Dataset*: https://www.kaggle.com/datasets/laotse/credit-risk-dataset, one row per loan application).
 
 | Column | Type | Meaning |
 |---|---|---|
