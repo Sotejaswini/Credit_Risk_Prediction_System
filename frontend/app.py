@@ -9,7 +9,7 @@ st.caption("Educational ML demonstration — not a real lending decision tool.")
 
 with st.sidebar:
     st.header("API settings")
-    api_url = st.text_input("API base URL", "http://127.0.0.1:8000").rstrip("/")
+    api_url = st.text_input("API base URL", "https://credit-risk-prediction-system-yajl.onrender.com/").rstrip("/")
     st.caption("Start the FastAPI server before making predictions.")
 
 st.subheader("Loan applicant details")
