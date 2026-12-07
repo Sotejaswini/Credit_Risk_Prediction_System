@@ -402,4 +402,7 @@ pytest -v
 - [ ] CI with GitHub Actions (`pytest` on every push)
 - [ ] Model monitoring and drift detection (PSI)
 
+## License
+
+This project is licensed under the MIT License.
 ---
